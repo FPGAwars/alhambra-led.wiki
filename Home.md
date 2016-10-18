@@ -18,6 +18,10 @@ La **Alhambra-led** se enchufa a cualquiera de los **conectores macho de 3 pines
 
 El PCB está diseñado con la herramienta libre [FreeCAD](http://www.freecadweb.org/), y las fuentes están disponibles para que se pueden realizar las modificaciones que se quieran
 
+## Rasty: Probando los leds
+
+TODO
+
 ## Descargas
 
 | Fichero       | Descripción |
