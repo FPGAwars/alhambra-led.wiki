@@ -12,6 +12,7 @@
 
 ![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-3.jpg)
 
+La **Alhambra-led** se enchufa a cualquiera de los **conectores macho de 3 pines** que tienen las 20 entradas/salidas de la Icezum Alhambra
 
 ## Descargas
 
