@@ -8,7 +8,10 @@
 
 ## Introducción
 
-  Placa **periférica** para la tarjeta [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), con un **led**. Incluye un **transistor** para que el led luzca con mayor luminosidad. El PCB de la placa es **imprimible** con una impresora 3D, de manera que podemos tener todas las que queramos. Sólo hace falta comprar los componentes y soldarlos.
+  Placa **periférica** para la tarjeta [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), con un **led**. Incluye un **transistor** para que el led luzca con mayor luminosidad. El PCB de la placa es **imprimible** con una impresora 3D, de manera que podemos tener todas las que queramos. Sólo hace falta comprar los componentes y soldarlos
+
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-3.jpg)
+
 
 ## Descargas
 
