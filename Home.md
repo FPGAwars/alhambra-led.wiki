@@ -14,6 +14,10 @@
 
 La **Alhambra-led** se enchufa a cualquiera de los **conectores macho de 3 pines** que tienen las 20 entradas/salidas de la Icezum Alhambra
 
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-1.png)
+
+El PCB está diseñado con la herramienta libre [FreeCAD](http://www.freecadweb.org/), y las fuentes están disponibles para que se pueden realizar las modificaciones que se quieran
+
 ## Descargas
 
 | Fichero       | Descripción |
