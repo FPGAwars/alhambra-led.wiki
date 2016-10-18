@@ -1,10 +1,10 @@
 # Placa Icezum Alhambra-Led
 
-![]()
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-2.png)
 
 ## Repositorio
 
-[Github repo]()
+[Github repo](https://github.com/FPGAwars/alhambra-led)
 
 ## Introducción
 
