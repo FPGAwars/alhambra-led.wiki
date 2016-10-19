@@ -37,7 +37,7 @@ Los leds de Rasty se hacen parpadear con este **circuito de Icestudio**:
 
 ## Fotos
 
-| [Album de fotos en Google]()   |           |
+| [Album de fotos en Google](https://goo.gl/photos/GkMBSjNA3ZM8TuF46)   |           |
 |------------|----------|
 | [[|width=300px]]     | [[|width=300px]] | 
 | [[|width=300px]]     | [[|width=300px]] |
