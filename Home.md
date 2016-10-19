@@ -20,7 +20,7 @@ El PCB está diseñado con la herramienta libre [FreeCAD](http://www.freecadweb.
 
 ## Rasty: Probando los leds
 
-TODO
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-4.jpg)
 
 ## Descargas
 
