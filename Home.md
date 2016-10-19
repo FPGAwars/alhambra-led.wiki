@@ -45,8 +45,8 @@ TODO
 | Fichero       | Descripción |
 | ------------- |-------------|
 | [pcb-alhambra-led.fcstd](https://github.com/FPGAwars/alhambra-led/raw/master/Printable-PCB/pcb-alhambra-led.fcstd) | PCB. Fichero fuente en **FreeCAD**  |
-| [pcb-alhambra-led.stl](https://github.com/FPGAwars/alhambra-led/raw/master/Printable-PCB/pcb-alhambra-led.stl) |  **STL** |
-| []() |  **STL** |
+| [pcb-alhambra-led.stl](https://github.com/FPGAwars/alhambra-led/raw/master/Printable-PCB/pcb-alhambra-led.stl) | PCB. Fichero para imprimir. **STL** |
+| [pcb-alhambra-led.step](https://github.com/FPGAwars/alhambra-led/raw/master/Printable-PCB/pcb-alhambra-led.step) |  PCB. Fichero en **STEP** |
 | []() |  **STL** |
 
 ## Fotos
