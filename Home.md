@@ -20,7 +20,13 @@ El PCB está diseñado con la herramienta libre [FreeCAD](http://www.freecadweb.
 
 ## Rasty: Probando los leds
 
+Para probar la placa **Alhambra-led**, se han fabricado 8 (diferentes versiones, para probar) y se han conectado a la **Icezum Alhambra**. ¡Así ha nacido **Rasty**!
+
 ![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-4.jpg)
+
+Los leds de Rasty se hacen parpadear con este **circuito de Icestudio**:
+
+![]()
 
 ## Descargas
 
