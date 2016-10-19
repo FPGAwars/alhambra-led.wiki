@@ -18,6 +18,14 @@ La **Alhambra-led** se enchufa a cualquiera de los **conectores macho de 3 pines
 
 El PCB está diseñado con la herramienta libre [FreeCAD](http://www.freecadweb.org/), y las fuentes están disponibles para que se pueden realizar las modificaciones que se quieran
 
+## Esquema
+
+TODO
+
+## Listado de materiales
+
+TODO
+
 ## Rasty: Probando los leds
 
 Para probar la placa **Alhambra-led**, se han fabricado 8 (diferentes versiones, para probar) y se han conectado a la **Icezum Alhambra**. ¡Así ha nacido **Rasty**!
@@ -51,7 +59,7 @@ TODO
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
 ## Licencia
 
-![]()
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/attribution-share-alike-creative-commons-license.png)
 
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -60,7 +68,7 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 * [Freecad](http://www.freecadweb.org/)
 
 ## Noticias
-* **18/Oct/2016**: Añadida la pieza a esta wiki
+* **19/Oct/2016**: Añadida la pieza a esta wiki
 
 
 
