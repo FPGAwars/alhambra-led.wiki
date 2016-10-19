@@ -26,7 +26,11 @@ Para probar la placa **Alhambra-led**, se han fabricado 8 (diferentes versiones,
 
 Los leds de Rasty se hacen parpadear con este **circuito de Icestudio**:
 
-![]()
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-05.png)
+
+## Montaje de la Alhambra Led
+
+TODO
 
 ## Descargas
 
