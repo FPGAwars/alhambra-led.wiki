@@ -31,7 +31,7 @@ Las señales **S**, **V**, **G** son las que se tienen acceso en los conectores 
 
 | Componente | Descripción |
 |------------|--------------|
-| [[|width=300px]] | Resistencia de 220ohm, 1/4W, pasante |
+| [[https://github.com/FPGAwars/alhambra-led/raw/master/wiki/Alhambra-led-componente-1.png|width=300px]] | Resistencia de 220ohm, 1/4W, pasante |
 | [[|width=300px]] | Resistencia de 2K2, 1/4W, pasante
 | [[|width=300px]] | Transistor NPN BC635/BC637 (o cualquiera compatible). Encapsulado TO-92
 | [[|width=300px]] | Led de 3mm, pasante
