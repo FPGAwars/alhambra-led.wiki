@@ -29,7 +29,10 @@ Las señales **S**, **V**, **G** son las que se tienen acceso en los conectores 
 
 ## Listado de materiales
 
-TODO
+| Image      |  Description
+|------------|--------------
+| [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg|width=400px]] | Resistencia de 220ohm 1/4W, pasante
+| [[|width=400px]] | 
 
 ## Rasty: Probando los leds
 
