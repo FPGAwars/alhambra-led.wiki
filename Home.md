@@ -53,7 +53,42 @@ Los leds de Rasty se hacen parpadear con este **circuito de Icestudio**:
 
 ## Montaje de la Alhambra Led
 
-TODO
+El montaje es similar al del [PCB Imprimible Hola Mundo](https://github.com/Obijuan/3D-parts/wiki/PCB-Led-hola-mundo#instrucciones-de-montaje), pero con dos componentes más
+
+### Paso 1: Materiales necesarios
+
+Conseguir todos los materiales necesarios:
+
+* PCB de la Alhambra-led, impreso en 3D
+* Una chincheta
+* Una resistencia de 220 ohmios y 1/4 Watios de potencia
+* Una resistencia de 2K2 y 1/4 Watios
+* Un transistor NPN BC635 (o compatible), en encapsulado TO-92
+* Un conector acodado de 3 pines, de 2.54mm de paso
+
+### Paso 2: Repasar los taladros con la chincheta
+
+Para que el PCB se imprima bien, tiene una capa de 0.2mm de plástico cubriendo los talados. Con una chincheta realizamos la perforación completa
+
+### Paso 3: Insertar los componentes
+
+**¡Ojo con la polaridad del led!** La pata más larga (+) tiene que estar mirando hacia el conector acodado (en el lado donde hay un + impreso)
+
+### Paso 4: Doblar y cortar las patas de los componentes
+
+Doblar las patas de los componentes. Meterlas por las canaletas hasta que lleguen a al punto de contacto. Cortar el sobrante
+
+### Paso 5: Dar puntos de soldadura
+
+### Paso 6: Unir la pata - del led con G
+
+La pata negativa del led se tiene que unir con el pin G del conector. Como la pata del led no llega, hay que utilizar el sobrante de las otras patas (cortado) para hacer una "cable" que una ambos componentes
+
+La placa por detrás, una vez realizadas todas las soldaduras, debería quedar así:
+
+![]()
+
+
 
 ## Descargas
 
