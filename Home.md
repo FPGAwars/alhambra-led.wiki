@@ -95,7 +95,8 @@ La placa por detrás, una vez realizadas todas las soldaduras, debería quedar a
 | [pcb-alhambra-led.fcstd](https://github.com/FPGAwars/alhambra-led/raw/master/Printable-PCB/pcb-alhambra-led.fcstd) | PCB. Fichero fuente en **FreeCAD**  |
 | [pcb-alhambra-led.stl](https://github.com/FPGAwars/alhambra-led/raw/master/Printable-PCB/pcb-alhambra-led.stl) | PCB. Fichero para imprimir. **STL** |
 | [pcb-alhambra-led.step](https://github.com/FPGAwars/alhambra-led/raw/master/Printable-PCB/pcb-alhambra-led.step) |  PCB. Fichero en **STEP** |
-| []() |  |
+| [alhambra-led-test1-button.ice](https://github.com/FPGAwars/alhambra-led/blob/master/test/alhambra-led-test1-button.ice) | Ejemplo de pruebas. Se encienden todos los leds conectados de D6 a D13 cuando se aprieta el pulsador SW1 |
+| [alhambra-led-test2-blink.ice](https://github.com/FPGAwars/alhambra-led/blob/master/test/alhambra-led-test2-blink.ice) | Ejemplo de pruebas. Se hacen parpadear los leds de D6 a D13, en dos grupos (Rasty) |
 
 ## Fotos
 
