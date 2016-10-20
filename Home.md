@@ -29,10 +29,13 @@ Las señales **S**, **V**, **G** son las que se tienen acceso en los conectores 
 
 ## Listado de materiales
 
-| Image      |  Description
+| Componente      |  Descripción
 |------------|--------------
-| [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg|width=400px]] | Resistencia de 220ohm 1/4W, pasante
-| [[|width=400px]] | 
+| [[|width=300px]] | Resistencia de 220ohm, 1/4W, pasante
+| [[|width=300px]] | Resistencia de 2K2, 1/4W, pasante
+| [[|width=300px]] | Transistor NPN BC635/BC637 (o cualquiera compatible). Encapsulado TO-92
+| [[|width=300px]] | Led de 3mm, pasante
+| [[|width=300px]] | Conector acodado de 3 pines. Paso 2.54mm. Pasante
 
 ## Rasty: Probando los leds
 
