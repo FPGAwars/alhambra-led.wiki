@@ -86,9 +86,7 @@ La pata negativa del led se tiene que unir con el pin G del conector. Como la pa
 
 La placa por detrás, una vez realizadas todas las soldaduras, debería quedar así:
 
-![]()
-
-
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-08.jpg)
 
 ## Descargas
 
