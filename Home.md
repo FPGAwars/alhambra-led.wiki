@@ -83,9 +83,10 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 ## Enlaces
 * [Pieza en Youmagine](https://www.youmagine.com/designs/penrose-p2-tiles-boxes)
 * [Freecad](http://www.freecadweb.org/)
+* [PCB imprimible "hola mundo"](https://github.com/Obijuan/3D-parts/wiki/PCB-Led-hola-mundo)
 
 ## Noticias
-* **19/Oct/2016**: Añadida la pieza a esta wiki
+* **20/Oct/2016**: Añadida la pieza a esta wiki
 
 
 
