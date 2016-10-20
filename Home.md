@@ -1,4 +1,4 @@
-# Placa Icezum Alhambra-Led
+# Placa Alhambra-Led
 
 ![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-2.png)
 
