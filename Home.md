@@ -20,7 +20,12 @@ El PCB está diseñado con la herramienta libre [FreeCAD](http://www.freecadweb.
 
 ## Esquema
 
-TODO
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-06.png)
+
+Las señales **S**, **V**, **G** son las que se tienen acceso en los conectores macho de 3 pines de la Icezum Alhambra:
+* **S**: Señal. Viene del pin de la FPGA
+* **V**: VCC. Alimentación de 5V. Viene a través del switch de on/off de manera que lo usamos para "apagar" el periférico
+* **G**: GND. Masa
 
 ## Listado de materiales
 
