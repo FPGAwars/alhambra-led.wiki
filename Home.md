@@ -34,7 +34,7 @@ Para probar la placa **Alhambra-led**, se han fabricado 8 (diferentes versiones,
 
 Y aquí un **vídeo de Youtube** con **Rasty** en acción:
 
-![Click to see the youtube video](http://img.youtube.com/vi/VZ_IasmPMYM/0.jpg)](https://www.youtube.com/watch?v=VZ_IasmPMYM))
+[![Click to see the youtube video](http://img.youtube.com/vi/VZ_IasmPMYM/0.jpg)](https://www.youtube.com/watch?v=VZ_IasmPMYM))
 
 Los leds de Rasty se hacen parpadear con este **circuito de Icestudio**:
 
