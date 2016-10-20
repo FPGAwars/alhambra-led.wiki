@@ -29,9 +29,9 @@ Las señales **S**, **V**, **G** son las que se tienen acceso en los conectores 
 
 ## Listado de materiales
 
-| Componente      |  Descripción |
+| Componente | Descripción |
 |------------|--------------|
-| [[|width=300px]] | Resistencia de 220ohm, 1/4W, pasante
+| [[|width=300px]] | Resistencia de 220ohm, 1/4W, pasante |
 | [[|width=300px]] | Resistencia de 2K2, 1/4W, pasante
 | [[|width=300px]] | Transistor NPN BC635/BC637 (o cualquiera compatible). Encapsulado TO-92
 | [[|width=300px]] | Led de 3mm, pasante
