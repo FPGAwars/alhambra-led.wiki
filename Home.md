@@ -117,7 +117,7 @@ La placa por detrás, una vez realizadas todas las soldaduras, debería quedar a
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Enlaces
-* [Pieza en Youmagine](https://www.youmagine.com/designs/penrose-p2-tiles-boxes)
+* [Pieza en Youmagine]()
 * [Freecad](http://www.freecadweb.org/)
 * [PCB imprimible "hola mundo"](https://github.com/Obijuan/3D-parts/wiki/PCB-Led-hola-mundo)
 
