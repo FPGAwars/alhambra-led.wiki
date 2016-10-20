@@ -102,7 +102,10 @@ La placa por detrás, una vez realizadas todas las soldaduras, debería quedar a
 
 | [Album de fotos en Google](https://goo.gl/photos/GkMBSjNA3ZM8TuF46)   |           |
 |------------|----------|
-| [[|width=300px]]     | [[|width=300px]] | 
+| [[https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-09.jpg|width=300px]]     | [[https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-10.jpg|width=300px]] | 
+| [[|width=300px]]     | [[|width=300px]] |
+| [[|width=300px]]     | [[|width=300px]] |
+| [[|width=300px]]     | [[|width=300px]] |
 | [[|width=300px]]     | [[|width=300px]] |
 
 
