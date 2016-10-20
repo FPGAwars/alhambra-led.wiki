@@ -120,6 +120,8 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 * [Pieza en Youmagine]()
 * [Freecad](http://www.freecadweb.org/)
 * [PCB imprimible "hola mundo"](https://github.com/Obijuan/3D-parts/wiki/PCB-Led-hola-mundo)
+* [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* [Icestudio](https://github.com/FPGAwars/icestudio)
 
 ## Noticias
 * **20/Oct/2016**: Añadida la pieza a esta wiki
