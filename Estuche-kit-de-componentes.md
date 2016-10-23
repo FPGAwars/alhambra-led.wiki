@@ -16,7 +16,7 @@ También, sirve de **prueba de concepto e inspiración** para crear pequeños ki
 
 ## Vídeo
 
-Vídeo en Youtube. Pinchar en la imagen para ver
+**Vídeo en Youtube**. Pinchar en la imagen para ver
 
 [![Click to see the youtube video](http://img.youtube.com/vi/QZlJ4itOltI/0.jpg)](https://www.youtube.com/watch?v=QZlJ4itOltI)
 
