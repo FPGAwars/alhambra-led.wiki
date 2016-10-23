@@ -8,6 +8,23 @@
 
 ## Introducción
 
+TODO
+
+## Vídeo
+
+## Descargas
+
+| Fichero       | Descripción |
+| ------------- |-------------|
+| []() | Plantilla para el estuche. Fichero fuente en **Inkscape** (SVG) |
+| []() | PDF |
+
+## Fotos
+
+| [Album de fotos en Google](https://goo.gl/photos/GkMBSjNA3ZM8TuF46)   |           |
+|------------|----------|
+| [[|width=300px]]     | [[|width=300px]] | 
+| [[|width=300px]]     | [[|width=300px]] | 
 
 
 ## Autor
