@@ -48,7 +48,7 @@ y ahora **doblamos** sobre la regla:
 
 ![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-08.png)
 
-### Paso 4: Hacer elsSegundo doblez
+### Paso 4: Hacer el segundo doblez
 
 Repetimos el proceso con la s**egunda línea horizontal**, que está justo debajo del texto Alhambra-led:
 
@@ -60,7 +60,17 @@ Repetimos el proceso con la s**egunda línea horizontal**, que está justo debaj
 
 ### Paso 5: Hacer el tercer doblez
 
-TODO
+Por último queda por doblar la solapa inferior. Giramos 180 grados la plantilla y doblamos:
+
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-12.png)
+
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-13.png)
+
+Y ya lo tenemos listo:
+
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-14.png)
+
+
 
 ### Paso 6: Realizar un corte con el cuter
 
