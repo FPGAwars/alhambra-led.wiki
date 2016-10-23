@@ -81,11 +81,17 @@ Usar un **cutter** para hacer un **corte en las líneas de puntos superiores**. 
 
 ### Paso 7: Colocar los componentes
 
-TODO
+Colocar los componentes sobre sus **huellas** y poner un **trozo de celo para sujetarlos**:
+
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-17.png)
+
+Este es el **estuche inicial sin componentes** y el **final con los componentes colocados**:
+
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-18.png)
 
 ### Paso 8: Cerrar
 
-TODO
+Por último **cerramos el estuche**. ¡Ya tenemos listo nuestro kit!
 
 ## Descargas
 
