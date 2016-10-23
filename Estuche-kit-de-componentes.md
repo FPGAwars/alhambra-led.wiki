@@ -48,17 +48,29 @@ y ahora **doblamos** sobre la regla:
 
 ![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-08.png)
 
-### Paso 5: Segundo doblez
+### Paso 4: Hacer elsSegundo doblez
 
 Repetimos el proceso con la s**egunda línea horizontal**, que está justo debajo del texto Alhambra-led:
 
-![]()
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-09.png)
 
-### Paso 4: Colocar los componentes
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-10.png)
+
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-11.png)
+
+### Paso 5: Hacer el tercer doblez
 
 TODO
 
-### Paso 5: Cerrar
+### Paso 6: Realizar un corte con el cuter
+
+TODO
+
+### Paso 7: Colocar los componentes
+
+TODO
+
+### Paso 8: Cerrar
 
 TODO
 
