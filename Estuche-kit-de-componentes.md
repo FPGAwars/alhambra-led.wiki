@@ -42,6 +42,18 @@ Colocamos un **regla** en la primera línea horizontal negra, justo encima de la
 
 ![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-06.png)
 
+y ahora **doblamos** sobre la regla:
+
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-07.png)
+
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-08.png)
+
+### Paso 5: Segundo doblez
+
+Repetimos el proceso con la s**egunda línea horizontal**, que está justo debajo del texto Alhambra-led:
+
+![]()
+
 ### Paso 4: Colocar los componentes
 
 TODO
