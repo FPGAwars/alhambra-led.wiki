@@ -2,6 +2,10 @@
 
 ![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-01.jpg)
 
+## Repositorio
+
+[Github repo](https://github.com/FPGAwars/alhambra-led/tree/master/kit)
+
 ## Introducción
 
 
