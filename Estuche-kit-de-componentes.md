@@ -22,6 +22,30 @@ Vídeo en Youtube. Pinchar en la imagen para ver
 
 ## Instrucciones para fabricar el kit de componentes Alhambra-led
 
+### Paso 1: Imprimir la plantilla
+
+Descargar la plantilla, bien en SVG o PDF
+
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-03.png)
+
+La imprimimos en una hoja Din A4 (o en una cartulina para que quede mejor):
+
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-04.png)
+
+### Paso 2: Recortar la plantilla
+
+TODO
+
+### Paso 3: Hacer tres pliegues para construir el estuche
+
+TODO
+
+### Paso 4: Colocar los componentes
+
+TODO
+
+### Paso 5: Cerrar
+
 TODO
 
 ## Descargas
