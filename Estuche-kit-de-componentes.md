@@ -38,7 +38,7 @@ La imprimimos en una hoja Din A4 (o en una cartulina para que quede mejor):
 
 ### Paso 3: Hacer el primer pliegue
 
-Colocamos un regla en la primera línea horizontal negra, justo encima de la palabra Alhambra-led
+Colocamos un **regla** en la primera línea horizontal negra, justo encima de la **palabra Alhambra-led**
 
 ![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-06.png)
 
