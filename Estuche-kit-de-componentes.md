@@ -99,8 +99,8 @@ Por último **cerramos el estuche**. ¡Ya tenemos listo nuestro kit!
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() | Plantilla para el estuche. Fichero fuente en **Inkscape** (SVG) |
-| []() | PDF |
+| [component-paper-packaging.svg](https://github.com/FPGAwars/alhambra-led/raw/master/kit/component-paper-packaging.svg) | Plantilla para el estuche. Fichero fuente en **Inkscape** (SVG) |
+| [component-paper-packaging.pdf](https://github.com/FPGAwars/alhambra-led/raw/master/kit/component-paper-packaging.pdf) | Plantilla para el estuche. Fichero PDF |
 
 ## Fotos
 
