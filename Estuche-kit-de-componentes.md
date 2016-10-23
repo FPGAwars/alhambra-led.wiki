@@ -14,6 +14,12 @@ También, sirve de **prueba de concepto e inspiración** para crear pequeños ki
 
 ## Vídeo
 
+TODO
+
+## Instrucciones para fabricar el kit de componentes Alhambra-led
+
+TODO
+
 ## Descargas
 
 | Fichero       | Descripción |
