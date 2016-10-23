@@ -104,10 +104,10 @@ Por último **cerramos el estuche**. ¡Ya tenemos listo nuestro kit!
 
 ## Fotos
 
-| [Album de fotos en Google](https://goo.gl/photos/GkMBSjNA3ZM8TuF46)   |           |
-|------------|----------|
-| [[|width=300px]]     | [[|width=300px]] | 
-| [[|width=300px]]     | [[|width=300px]] | 
+| [Album de fotos en Google](https://goo.gl/photos/GkMBSjNA3ZM8TuF46)   |          
+|------------|
+| [[|width=300px]]     | 
+
 
 
 ## Autor
