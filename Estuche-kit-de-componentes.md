@@ -77,7 +77,7 @@ Usar un **cutter** para hacer un **corte en las líneas de puntos superiores**. 
 
 ![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-15.png)
 
-![]()https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-16.png
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-16.png)
 
 ### Paso 7: Colocar los componentes
 
