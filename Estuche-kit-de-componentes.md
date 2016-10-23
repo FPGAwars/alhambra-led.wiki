@@ -71,10 +71,13 @@ Y ya lo tenemos listo:
 ![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-14.png)
 
 
+### Paso 6: Realizar un corte con el cutter
 
-### Paso 6: Realizar un corte con el cuter
+Usar un **cutter** para hacer un **corte en las líneas de puntos superiores**. Este será el hueco por donde entrará la **pestaña inferir** al cerrar el estuche:
 
-TODO
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-15.png)
+
+![]()https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-16.png
 
 ### Paso 7: Colocar los componentes
 
