@@ -8,7 +8,9 @@
 
 ## Introducción
 
-TODO
+**Estuche de papel/cartulina** para presentar los componentes de la placa [Alhambra-led](https://github.com/FPGAwars/alhambra-led/wiki). Si vas a dar un taller, presentarlo en este estuche DIY mola mas :-)
+
+También, sirve de **prueba de concepto e inspiración** para crear pequeños kits que luego puedas vender. El usuario recibe este estuche y sólo tiene que imprimirse la Alhambra-led y montarla
 
 ## Vídeo
 
