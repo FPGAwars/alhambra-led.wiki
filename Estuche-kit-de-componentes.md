@@ -93,6 +93,8 @@ Este es el **estuche inicial sin componentes** y el **final con los componentes 
 
 Por último **cerramos el estuche**. ¡Ya tenemos listo nuestro kit!
 
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-19.png)
+
 ## Descargas
 
 | Fichero       | Descripción |
