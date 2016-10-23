@@ -34,11 +34,13 @@ La imprimimos en una hoja Din A4 (o en una cartulina para que quede mejor):
 
 ### Paso 2: Recortar la plantilla
 
-TODO
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-05.png)
 
-### Paso 3: Hacer tres pliegues para construir el estuche
+### Paso 3: Hacer el primer pliegue
 
-TODO
+Colocamos un regla en la primera línea horizontal negra, justo encima de la palabra Alhambra-led
+
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/alhambra-led-kit-06.png)
 
 ### Paso 4: Colocar los componentes
 
