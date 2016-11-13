@@ -80,9 +80,9 @@ Doblar las patas de los componentes. Meterlas por las canaletas hasta que llegue
 
 ### Paso 5: Dar puntos de soldadura
 
-### Paso 6: Unir la pata - del led con G
+### Paso 6: Unir el emisor del transistor con G
 
-La pata negativa del led se tiene que unir con el pin G del conector. Como la pata del led no llega, hay que utilizar el sobrante de las otras patas (cortado) para hacer una "cable" que una ambos componentes
+El emisor del transitor se tiene que unir con el pin G del conector. Como la pata del transistor no llega, hay que utilizar el sobrante de las otras patas (cortado) para hacer una "cable" que una ambos componentes
 
 La placa por detrás, una vez realizadas todas las soldaduras, debería quedar así:
 
